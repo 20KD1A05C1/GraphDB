@@ -1,0 +1,97 @@
+project,technology
+Knowledge Graph,Kubernetes
+Knowledge Graph,PostgreSQL
+Knowledge Graph,Kafka
+Knowledge Graph,ElasticSearch
+Knowledge Graph,Flask
+Knowledge Graph,React
+Enterprise Chatbot,MongoDB
+Enterprise Chatbot,Docker
+Enterprise Chatbot,Terraform
+Cloud Migration,Neo4j
+Cloud Migration,Kubernetes
+Cloud Migration,React
+Cloud Migration,Snowflake
+Cloud Migration,Redis
+Cloud Migration,LangChain
+Kubernetes Upgrade,Flask
+Kubernetes Upgrade,Angular
+Kubernetes Upgrade,Redis
+Kubernetes Upgrade,ElasticSearch
+Kubernetes Upgrade,Snowflake
+Payment Gateway,PostgreSQL
+Payment Gateway,Spark
+Payment Gateway,Kafka
+Payment Gateway,Redis
+Payment Gateway,LangChain
+Fraud Detection,LangChain
+Fraud Detection,Redis
+Fraud Detection,React
+Fraud Detection,Docker
+Fraud Detection,Terraform
+Patient Portal,AWS
+Patient Portal,FastAPI
+Patient Portal,Neo4j
+Patient Portal,Kafka
+Patient Portal,Flask
+Patient Portal,Angular
+Medical Analytics,FastAPI
+Medical Analytics,Spring Boot
+Medical Analytics,Snowflake
+CI/CD Automation,Kubernetes
+CI/CD Automation,LangChain
+CI/CD Automation,Terraform
+CI/CD Automation,React
+CI/CD Automation,AWS
+CI/CD Automation,Redis
+Monitoring Platform,Redis
+Monitoring Platform,Angular
+Monitoring Platform,LangChain
+Monitoring Platform,PostgreSQL
+GraphRAG,LangChain
+GraphRAG,MongoDB
+GraphRAG,Gemini API
+GraphRAG,Snowflake
+Customer 360,Neo4j
+Customer 360,MongoDB
+Customer 360,FastAPI
+Customer 360,AWS
+Customer 360,Redis
+Data Lake,Spring Boot
+Data Lake,Snowflake
+Data Lake,FastAPI
+Data Lake,React
+Data Lake,Gemini API
+Data Lake,LangChain
+Loan Processing,Azure
+Loan Processing,Angular
+Loan Processing,PostgreSQL
+Loan Processing,Docker
+Loan Processing,LangChain
+Inventory System,Snowflake
+Inventory System,Spring Boot
+Inventory System,FastAPI
+Inventory System,Spark
+Inventory System,Neo4j
+Inventory System,React
+HR Portal,Gemini API
+HR Portal,Neo4j
+HR Portal,Kafka
+HR Portal,PostgreSQL
+HR Portal,FastAPI
+HR Portal,Angular
+Recommendation Engine,ElasticSearch
+Recommendation Engine,Spring Boot
+Recommendation Engine,LangChain
+Recommendation Engine,Azure
+Retail Analytics,Kubernetes
+Retail Analytics,Docker
+Retail Analytics,Kafka
+Retail Analytics,FastAPI
+Retail Analytics,MongoDB
+Claims Processing,Snowflake
+Claims Processing,Spring Boot
+Claims Processing,Kubernetes
+Log Analytics,FastAPI
+Log Analytics,Flask
+Log Analytics,React

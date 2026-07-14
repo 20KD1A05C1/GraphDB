@@ -1,0 +1,21 @@
+project_id,project,department,status
+1,Knowledge Graph,AI,Active
+2,Enterprise Chatbot,AI,Active
+3,Cloud Migration,Cloud,Planning
+4,Kubernetes Upgrade,Cloud,Active
+5,Payment Gateway,Banking,Planning
+6,Fraud Detection,Banking,Active
+7,Patient Portal,Healthcare,Completed
+8,Medical Analytics,Healthcare,Active
+9,CI/CD Automation,DevOps,Planning
+10,Monitoring Platform,DevOps,Active
+11,GraphRAG,AI,Planning
+12,Customer 360,Banking,Planning
+13,Data Lake,Cloud,Active
+14,Loan Processing,Banking,Planning
+15,Inventory System,Cloud,Active
+16,HR Portal,Cloud,Completed
+17,Recommendation Engine,AI,Planning
+18,Retail Analytics,AI,Planning
+19,Claims Processing,Healthcare,Planning
+20,Log Analytics,DevOps,Planning
